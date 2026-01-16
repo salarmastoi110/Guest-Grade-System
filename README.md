@@ -16,11 +16,8 @@ It helps students calculate:
 ✅ Grade (A+, A, B, C, Fail)  
 ✅ GPA (per subject & overall weighted GPA)  
 
----
 
 ## 🖥️ Example Run
-
-```bash
 Enter number of subjects: 2
 
 Subject Name: IDS
@@ -54,13 +51,8 @@ Overall GPA: 3.1
 
 ⚡ Installation & Run
 Clone the repo and run the Python file:
-
-git clone https://github.com/your-username/quest-grade-system.git
-cd quest-grade-system
 python grade_system.py
 📂 Project Structure
-perl
-Copy code
 quest-grade-system/
 ├── grade_system.py   # Main program
 ├── README.md         # Documentation
@@ -77,7 +69,6 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 This project is licensed under the MIT License.
 
 ✨ Developed with ❤️ by Salaar Mastoi
----
 
 ⚡ This README will look **colorful, clean, and professional** on GitHub.  
 
