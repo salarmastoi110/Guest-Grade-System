@@ -5,9 +5,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Made with ❤️](https://img.shields.io/badge/Made%20with-❤️-red)
 
----
-
-## ✨ Overview
+✨ Overview
 This is a **Python-based Grade System** developed for **QUEST Nawabshah** 🎓.  
 It helps students calculate:
 
@@ -17,7 +15,7 @@ It helps students calculate:
 ✅ GPA (per subject & overall weighted GPA)  
 
 
-## 🖥️ Example Run
+Example Run
 Enter number of subjects: 2
 
 Subject Name: IDS
@@ -69,7 +67,3 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 This project is licensed under the MIT License.
 
 ✨ Developed with ❤️ by Salaar Mastoi
-
-⚡ This README will look **colorful, clean, and professional** on GitHub.  
-
-Do you want me to also **add a logo/banner design (custom header image)** for the top of your README so it looks even more stylish?
